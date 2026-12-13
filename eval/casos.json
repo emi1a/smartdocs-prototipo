@@ -1,0 +1,97 @@
+[
+ {
+  "n": 1,
+  "tipo": "Consulta válida",
+  "q": "¿Qué hago si un cliente olvida su contraseña?",
+  "esperado": "Procedimiento de restablecimiento de MAN-001 v3.2 §7 (vigente)",
+  "confiable": true,
+  "top3": [
+   "MAN-001 §7 (1.00)",
+   "MAN-002 §6 (0.73)",
+   "PRO-001 §2 (0.70)"
+  ],
+  "ms": 5.8,
+  "cumple": true,
+  "kw_top3": [
+   "MAN-001 §7",
+   "MAN-002 §6",
+   "MAN-001 §7"
+  ]
+ },
+ {
+  "n": 2,
+  "tipo": "Consulta similar (sinónimos)",
+  "q": "Mi cuenta de empleado quedó bloqueada, ¿cómo la desbloqueo?",
+  "esperado": "PRO-001 §2 o §3 (restablecer acceso de colaborador)",
+  "confiable": true,
+  "top3": [
+   "MAN-002 §5 (0.75)",
+   "PRO-001 §2 (0.65)",
+   "PRO-004 §4 (0.61)"
+  ],
+  "ms": 4.4,
+  "cumple": true,
+  "kw_top3": [
+   "PRO-001 §2",
+   "MAN-002 §5",
+   "PRO-003 §2"
+  ]
+ },
+ {
+  "n": 3,
+  "tipo": "Consulta ambigua",
+  "q": "¿Cuánto tiempo se conservan los expedientes?",
+  "esperado": "Resultado justificable: POL-004 §5 o POL-002 §5",
+  "confiable": true,
+  "top3": [
+   "POL-004 §5 (0.81)",
+   "POL-002 §5 (0.79)",
+   "PRO-001 §4 (0.74)"
+  ],
+  "ms": 4.1,
+  "cumple": true,
+  "kw_top3": [
+   "POL-004 §5",
+   "POL-002 §5",
+   "PRO-005 §3"
+  ]
+ },
+ {
+  "n": 4,
+  "tipo": "Información inexistente",
+  "q": "¿Cuál es la política de uso de redes sociales de la empresa?",
+  "esperado": "Mensaje de «sin resultado confiable»",
+  "confiable": true,
+  "top3": [
+   "POL-005 §3 (0.89)",
+   "POL-002 §4 (0.79)",
+   "POL-001 §7 (0.79)"
+  ],
+  "ms": 4.0,
+  "cumple": false,
+  "kw_top3": [
+   "POL-001 §5",
+   "POL-005 §4",
+   "POL-001 §1"
+  ]
+ },
+ {
+  "n": 5,
+  "tipo": "Mayor complejidad (varias secciones)",
+  "q": "Perdí una memoria USB con información de la empresa, ¿qué hago?",
+  "esperado": "POL-001 §5/§6 o PRO-004 §2 en los 3 primeros",
+  "confiable": true,
+  "top3": [
+   "POL-001 §5 (0.74)",
+   "MAN-001 §7 (0.54)",
+   "POL-005 §3 (0.43)"
+  ],
+  "ms": 3.9,
+  "cumple": true,
+  "kw_top3": [
+   "POL-001 §5",
+   "POL-001 §1",
+   "MAN-003 §1"
+  ]
+ }
+]

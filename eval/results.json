@@ -1,0 +1,1672 @@
+{
+ "threshold": 0.42750000000000027,
+ "retrieval": {
+  "todas (30)": {
+   "semantic": {
+    "n": 30,
+    "P1": 0.767,
+    "P3": 0.3,
+    "R3": 0.711,
+    "R5": 0.828,
+    "Hit5": 0.933,
+    "DocHit3": 1.0,
+    "MRR": 0.821,
+    "pos_prom": 2.43,
+    "ms": 23.43
+   },
+   "dense": {
+    "n": 30,
+    "P1": 0.767,
+    "P3": 0.3,
+    "R3": 0.711,
+    "R5": 0.828,
+    "Hit5": 0.933,
+    "DocHit3": 1.0,
+    "MRR": 0.821,
+    "pos_prom": 2.43,
+    "ms": 23.44
+   },
+   "keyword": {
+    "n": 30,
+    "P1": 0.6,
+    "P3": 0.267,
+    "R3": 0.611,
+    "R5": 0.694,
+    "Hit5": 0.8,
+    "DocHit3": 0.9,
+    "MRR": 0.683,
+    "pos_prom": 2.38,
+    "ms": 0.64
+   },
+   "hybrid": {
+    "n": 30,
+    "P1": 0.633,
+    "P3": 0.289,
+    "R3": 0.678,
+    "R5": 0.778,
+    "Hit5": 0.867,
+    "DocHit3": 0.933,
+    "MRR": 0.735,
+    "pos_prom": 3.6,
+    "ms": 45.5
+   }
+  },
+  "dev (10)": {
+   "semantic": {
+    "n": 10,
+    "P1": 0.6,
+    "P3": 0.267,
+    "R3": 0.5,
+    "R5": 0.65,
+    "Hit5": 0.8,
+    "DocHit3": 1.0,
+    "MRR": 0.667,
+    "pos_prom": 4.5,
+    "ms": 21.4
+   },
+   "dense": {
+    "n": 10,
+    "P1": 0.6,
+    "P3": 0.267,
+    "R3": 0.5,
+    "R5": 0.65,
+    "Hit5": 0.8,
+    "DocHit3": 1.0,
+    "MRR": 0.667,
+    "pos_prom": 4.5,
+    "ms": 21.4
+   },
+   "keyword": {
+    "n": 10,
+    "P1": 0.5,
+    "P3": 0.3,
+    "R3": 0.55,
+    "R5": 0.6,
+    "Hit5": 0.7,
+    "DocHit3": 0.8,
+    "MRR": 0.589,
+    "pos_prom": 3.5,
+    "ms": 0.63
+   },
+   "hybrid": {
+    "n": 10,
+    "P1": 0.4,
+    "P3": 0.3,
+    "R3": 0.55,
+    "R5": 0.7,
+    "Hit5": 0.8,
+    "DocHit3": 0.8,
+    "MRR": 0.578,
+    "pos_prom": 6.3,
+    "ms": 40.67
+   }
+  },
+  "test (20)": {
+   "semantic": {
+    "n": 20,
+    "P1": 0.85,
+    "P3": 0.317,
+    "R3": 0.817,
+    "R5": 0.917,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 0.897,
+    "pos_prom": 1.4,
+    "ms": 20.6
+   },
+   "dense": {
+    "n": 20,
+    "P1": 0.85,
+    "P3": 0.317,
+    "R3": 0.817,
+    "R5": 0.917,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 0.897,
+    "pos_prom": 1.4,
+    "ms": 20.49
+   },
+   "keyword": {
+    "n": 20,
+    "P1": 0.65,
+    "P3": 0.25,
+    "R3": 0.642,
+    "R5": 0.742,
+    "Hit5": 0.85,
+    "DocHit3": 0.95,
+    "MRR": 0.731,
+    "pos_prom": 1.89,
+    "ms": 0.62
+   },
+   "hybrid": {
+    "n": 20,
+    "P1": 0.75,
+    "P3": 0.283,
+    "R3": 0.742,
+    "R5": 0.817,
+    "Hit5": 0.9,
+    "DocHit3": 1.0,
+    "MRR": 0.814,
+    "pos_prom": 2.25,
+    "ms": 45.24
+   }
+  }
+ },
+ "by_cat": {
+  "ambigua": {
+   "semantic": {
+    "n": 3,
+    "P1": 1.0,
+    "P3": 0.556,
+    "R3": 0.778,
+    "R5": 0.778,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 21.18
+   },
+   "dense": {
+    "n": 3,
+    "P1": 1.0,
+    "P3": 0.556,
+    "R3": 0.778,
+    "R5": 0.778,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 20.99
+   },
+   "keyword": {
+    "n": 3,
+    "P1": 0.667,
+    "P3": 0.444,
+    "R3": 0.611,
+    "R5": 0.611,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 0.833,
+    "pos_prom": 1.33,
+    "ms": 0.65
+   },
+   "hybrid": {
+    "n": 3,
+    "P1": 1.0,
+    "P3": 0.444,
+    "R3": 0.611,
+    "R5": 0.778,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 43.21
+   }
+  },
+  "complejidad": {
+   "semantic": {
+    "n": 5,
+    "P1": 1.0,
+    "P3": 0.333,
+    "R3": 0.9,
+    "R5": 0.9,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 21.33
+   },
+   "dense": {
+    "n": 5,
+    "P1": 1.0,
+    "P3": 0.333,
+    "R3": 0.9,
+    "R5": 0.9,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 21.16
+   },
+   "keyword": {
+    "n": 5,
+    "P1": 1.0,
+    "P3": 0.333,
+    "R3": 0.9,
+    "R5": 0.9,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 0.64
+   },
+   "hybrid": {
+    "n": 5,
+    "P1": 1.0,
+    "P3": 0.333,
+    "R3": 0.9,
+    "R5": 0.9,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 1.0,
+    "pos_prom": 1.0,
+    "ms": 43.62
+   }
+  },
+  "directa": {
+   "semantic": {
+    "n": 11,
+    "P1": 0.727,
+    "P3": 0.273,
+    "R3": 0.727,
+    "R5": 0.909,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 0.818,
+    "pos_prom": 1.64,
+    "ms": 20.91
+   },
+   "dense": {
+    "n": 11,
+    "P1": 0.727,
+    "P3": 0.273,
+    "R3": 0.727,
+    "R5": 0.909,
+    "Hit5": 1.0,
+    "DocHit3": 1.0,
+    "MRR": 0.818,
+    "pos_prom": 1.64,
+    "ms": 20.8
+   },
+   "keyword": {
+    "n": 11,
+    "P1": 0.455,
+    "P3": 0.242,
+    "R3": 0.636,
+    "R5": 0.818,
+    "Hit5": 0.909,
+    "DocHit3": 0.909,
+    "MRR": 0.621,
+    "pos_prom": 2.0,
+    "ms": 0.63
+   },
+   "hybrid": {
+    "n": 11,
+    "P1": 0.545,
+    "P3": 0.303,
+    "R3": 0.818,
+    "R5": 0.818,
+    "Hit5": 0.909,
+    "DocHit3": 1.0,
+    "MRR": 0.72,
+    "pos_prom": 2.36,
+    "ms": 40.44
+   }
+  },
+  "sinónimo": {
+   "semantic": {
+    "n": 11,
+    "P1": 0.636,
+    "P3": 0.242,
+    "R3": 0.591,
+    "R5": 0.727,
+    "Hit5": 0.818,
+    "DocHit3": 1.0,
+    "MRR": 0.693,
+    "pos_prom": 4.27,
+    "ms": 20.63
+   },
+   "dense": {
+    "n": 11,
+    "P1": 0.636,
+    "P3": 0.242,
+    "R3": 0.591,
+    "R5": 0.727,
+    "Hit5": 0.818,
+    "DocHit3": 1.0,
+    "MRR": 0.693,
+    "pos_prom": 4.27,
+    "ms": 20.53
+   },
+   "keyword": {
+    "n": 11,
+    "P1": 0.545,
+    "P3": 0.212,
+    "R3": 0.455,
+    "R5": 0.5,
+    "Hit5": 0.545,
+    "DocHit3": 0.818,
+    "MRR": 0.561,
+    "pos_prom": 4.12,
+    "ms": 0.59
+   },
+   "hybrid": {
+    "n": 11,
+    "P1": 0.455,
+    "P3": 0.212,
+    "R3": 0.455,
+    "R5": 0.682,
+    "Hit5": 0.727,
+    "DocHit3": 0.818,
+    "MRR": 0.558,
+    "pos_prom": 6.73,
+    "ms": 40.93
+   }
+  }
+ },
+ "abstention": {
+  "semantic": {
+   "respondidas_correctamente": "29/30",
+   "rechazos_correctos": "5/6",
+   "detalle_rechazo": {
+    "N01": true,
+    "N02": true,
+    "N03": true,
+    "N04": true,
+    "N05": false,
+    "N06": true
+   }
+  },
+  "keyword": {
+   "respondidas_correctamente": "30/30",
+   "rechazos_correctos": "2/6",
+   "detalle_rechazo": {
+    "N01": true,
+    "N02": false,
+    "N03": true,
+    "N04": false,
+    "N05": false,
+    "N06": false
+   }
+  },
+  "hybrid": {
+   "respondidas_correctamente": "29/30",
+   "rechazos_correctos": "5/6",
+   "detalle_rechazo": {
+    "N01": true,
+    "N02": true,
+    "N03": true,
+    "N04": true,
+    "N05": false,
+    "N06": true
+   }
+  }
+ },
+ "abstention_test": {
+  "semantic": "2/3",
+  "keyword": "0/3",
+  "hybrid": "2/3"
+ },
+ "bootstrap_sem_minus_kw": {
+  "MRR": [
+   0.137,
+   -0.027,
+   0.302
+  ],
+  "Hit5": [
+   0.133,
+   0.033,
+   0.267
+  ]
+ },
+ "vigencia": {
+  "semantic": {
+   "sin_filtro": 4,
+   "con_filtro": 0
+  },
+  "dense": {
+   "sin_filtro": 4,
+   "con_filtro": 0
+  },
+  "keyword": {
+   "sin_filtro": 5,
+   "con_filtro": 0
+  },
+  "hybrid": {
+   "sin_filtro": 5,
+   "con_filtro": 0
+  }
+ },
+ "detalle": [
+  {
+   "id": "Q01",
+   "split": "dev",
+   "cat": "directa",
+   "q": "¿Qué hago si un cliente olvida su contraseña?",
+   "rel": [
+    "MAN-001§7",
+    "POL-001§3"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-001§7 (0.64)",
+     "POL-006§6 (0.63)",
+     "POL-001§2 (0.55)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-001§7 (0.64)",
+     "POL-006§6 (0.63)",
+     "POL-001§2 (0.55)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "POL-006§6 (5.90)",
+     "MAN-002§6 (5.17)",
+     "MAN-001§7 (5.12)"
+    ],
+    "first_correct": 3
+   },
+   "hybrid": {
+    "top3": [
+     "POL-006§6 (0.03)",
+     "MAN-001§7 (0.03)",
+     "MAN-002§6 (0.03)"
+    ],
+    "first_correct": 2
+   }
+  },
+  {
+   "id": "Q02",
+   "split": "dev",
+   "cat": "sinónimo",
+   "q": "¿Cómo solicito una laptop nueva?",
+   "rel": [
+    "PRO-002§2",
+    "PRO-002§3"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-002§1 (0.30)",
+     "POL-006§3 (0.30)",
+     "POL-006§1 (0.30)"
+    ],
+    "first_correct": 23
+   },
+   "dense": {
+    "top3": [
+     "PRO-002§1 (0.30)",
+     "POL-006§3 (0.30)",
+     "POL-006§1 (0.30)"
+    ],
+    "first_correct": 23
+   },
+   "keyword": {
+    "top3": [
+     "PRO-001§3 (3.07)",
+     "POL-002§3 (2.86)",
+     "MAN-001§5 (2.64)"
+    ],
+    "first_correct": null
+   },
+   "hybrid": {
+    "top3": [
+     "POL-002§3 (0.03)",
+     "PRO-001§3 (0.03)",
+     "MAN-001§5 (0.02)"
+    ],
+    "first_correct": 24
+   }
+  },
+  {
+   "id": "Q03",
+   "split": "dev",
+   "cat": "sinónimo",
+   "q": "Mi cuenta de empleado quedó bloqueada, ¿cómo la desbloqueo?",
+   "rel": [
+    "PRO-001§2",
+    "PRO-001§3"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-001§5 (0.62)",
+     "MAN-002§5 (0.62)",
+     "POL-006§6 (0.60)"
+    ],
+    "first_correct": 4
+   },
+   "dense": {
+    "top3": [
+     "PRO-001§5 (0.62)",
+     "MAN-002§5 (0.62)",
+     "POL-006§6 (0.60)"
+    ],
+    "first_correct": 4
+   },
+   "keyword": {
+    "top3": [
+     "PRO-001§2 (10.48)",
+     "MAN-002§5 (7.20)",
+     "PRO-003§2 (3.49)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-002§5 (0.03)",
+     "PRO-001§2 (0.03)",
+     "MAN-001§6 (0.03)"
+    ],
+    "first_correct": 2
+   }
+  },
+  {
+   "id": "Q04",
+   "split": "dev",
+   "cat": "directa",
+   "q": "¿A partir de qué monto una transferencia necesita doble autorización?",
+   "rel": [
+    "MAN-001§3"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-001§3 (0.72)",
+     "POL-003§1 (0.51)",
+     "POL-003§5 (0.50)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-001§3 (0.72)",
+     "POL-003§1 (0.51)",
+     "POL-003§5 (0.50)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-001§3 (5.34)",
+     "POL-004§5 (3.89)",
+     "PRO-002§3 (3.27)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-001§3 (0.03)",
+     "PRO-002§3 (0.03)",
+     "PRO-002§4 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q05",
+   "split": "dev",
+   "cat": "sinónimo",
+   "q": "Me equivoqué al capturar un pago ya autorizado, ¿se puede modificar?",
+   "rel": [
+    "MAN-001§5"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-001§6 (0.58)",
+     "PRO-001§5 (0.56)",
+     "POL-004§2 (0.51)"
+    ],
+    "first_correct": 8
+   },
+   "dense": {
+    "top3": [
+     "MAN-001§6 (0.58)",
+     "PRO-001§5 (0.56)",
+     "POL-004§2 (0.51)"
+    ],
+    "first_correct": 8
+   },
+   "keyword": {
+    "top3": [
+     "MAN-001§6 (4.36)",
+     "POL-006§7 (4.34)",
+     "POL-001§3 (3.18)"
+    ],
+    "first_correct": null
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-001§6 (0.03)",
+     "POL-001§3 (0.03)",
+     "MAN-001§8 (0.03)"
+    ],
+    "first_correct": 24
+   }
+  },
+  {
+   "id": "Q06",
+   "split": "dev",
+   "cat": "directa",
+   "q": "¿Cuántos días tengo para entregar las facturas de mi viaje?",
+   "rel": [
+    "POL-003§4"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-003§5 (0.72)",
+     "PRO-006§2 (0.61)",
+     "PRO-006§3 (0.58)"
+    ],
+    "first_correct": 4
+   },
+   "dense": {
+    "top3": [
+     "POL-003§5 (0.72)",
+     "PRO-006§2 (0.61)",
+     "PRO-006§3 (0.58)"
+    ],
+    "first_correct": 4
+   },
+   "keyword": {
+    "top3": [
+     "POL-003§5 (5.97)",
+     "POL-003§4 (5.42)",
+     "POL-003§1 (4.38)"
+    ],
+    "first_correct": 2
+   },
+   "hybrid": {
+    "top3": [
+     "POL-003§5 (0.03)",
+     "POL-003§4 (0.03)",
+     "PRO-006§2 (0.03)"
+    ],
+    "first_correct": 2
+   }
+  },
+  {
+   "id": "Q07",
+   "split": "dev",
+   "cat": "ambigua",
+   "q": "¿Cuánto tiempo se conservan los expedientes?",
+   "rel": [
+    "POL-004§5",
+    "POL-002§5"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-002§5 (0.67)",
+     "PRO-005§3 (0.64)",
+     "POL-004§5 (0.63)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-002§5 (0.67)",
+     "PRO-005§3 (0.64)",
+     "POL-004§5 (0.63)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "POL-004§5 (8.69)",
+     "POL-002§5 (7.70)",
+     "PRO-005§3 (4.87)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "POL-002§5 (0.03)",
+     "POL-004§5 (0.03)",
+     "PRO-005§3 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q08",
+   "split": "dev",
+   "cat": "sinónimo",
+   "q": "¿Qué hago si recibo un correo sospechoso de phishing?",
+   "rel": [
+    "PRO-004§2",
+    "POL-001§6"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-004§2 (0.76)",
+     "POL-001§6 (0.48)",
+     "PRO-004§4 (0.42)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-004§2 (0.76)",
+     "POL-001§6 (0.48)",
+     "PRO-004§4 (0.42)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-004§2 (10.77)",
+     "POL-001§6 (5.60)",
+     "POL-001§7 (2.61)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-004§2 (0.03)",
+     "POL-001§6 (0.03)",
+     "MAN-001§8 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q09",
+   "split": "dev",
+   "cat": "sinónimo",
+   "q": "¿Cada cuánto debo cambiar mi clave de acceso?",
+   "rel": [
+    "POL-001§2"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-001§2 (0.56)",
+     "MAN-001§7 (0.54)",
+     "PRO-001§3 (0.47)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-001§2 (0.56)",
+     "MAN-001§7 (0.54)",
+     "PRO-001§3 (0.47)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-001§3 (4.80)",
+     "PRO-001§2 (4.72)",
+     "PRO-002§6 (3.89)"
+    ],
+    "first_correct": 18
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-001§3 (0.03)",
+     "MAN-001§7 (0.03)",
+     "PRO-001§2 (0.03)"
+    ],
+    "first_correct": 5
+   }
+  },
+  {
+   "id": "Q10",
+   "split": "dev",
+   "cat": "directa",
+   "q": "¿Dónde encuentro los manuales vigentes de la empresa?",
+   "rel": [
+    "MAN-003§5",
+    "POL-002§4"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-003§5 (0.57)",
+     "MAN-003§1 (0.53)",
+     "MAN-001§1 (0.49)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-003§5 (0.57)",
+     "MAN-003§1 (0.53)",
+     "MAN-001§1 (0.49)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-003§5 (10.04)",
+     "POL-002§2 (3.68)",
+     "POL-002§3 (3.43)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-003§5 (0.03)",
+     "MAN-003§1 (0.03)",
+     "POL-002§2 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q11",
+   "split": "test",
+   "cat": "sinónimo",
+   "q": "Un cliente no logra comprobar quién es por el canal habitual, ¿qué procede?",
+   "rel": [
+    "MAN-001§8",
+    "POL-001§3"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-001§8 (0.52)",
+     "MAN-002§6 (0.48)",
+     "POL-004§3 (0.45)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-001§8 (0.52)",
+     "MAN-002§6 (0.48)",
+     "POL-004§3 (0.45)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-001§8 (7.71)",
+     "MAN-002§6 (5.59)",
+     "MAN-003§4 (4.53)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-001§8 (0.03)",
+     "MAN-002§6 (0.03)",
+     "POL-004§3 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q12",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿Cuántos intentos fallidos bloquean la cuenta del cliente en el portal?",
+   "rel": [
+    "MAN-002§5"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-002§5 (0.79)",
+     "MAN-001§7 (0.67)",
+     "PRO-001§2 (0.67)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-002§5 (0.79)",
+     "MAN-001§7 (0.67)",
+     "PRO-001§2 (0.67)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-002§5 (15.59)",
+     "PRO-001§2 (11.27)",
+     "MAN-001§7 (4.46)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-002§5 (0.03)",
+     "PRO-001§2 (0.03)",
+     "MAN-001§7 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q13",
+   "split": "test",
+   "cat": "sinónimo",
+   "q": "¿Qué papeles debe entregar un cliente nuevo para darse de alta?",
+   "rel": [
+    "POL-004§2"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-004§2 (0.58)",
+     "MAN-002§4 (0.56)",
+     "PRO-002§5 (0.53)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-004§2 (0.58)",
+     "MAN-002§4 (0.56)",
+     "PRO-002§5 (0.53)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-002§5 (4.71)",
+     "PRO-001§4 (4.20)",
+     "POL-004§3 (4.07)"
+    ],
+    "first_correct": 9
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-002§5 (0.03)",
+     "MAN-003§1 (0.03)",
+     "POL-004§3 (0.03)"
+    ],
+    "first_correct": 4
+   }
+  },
+  {
+   "id": "Q14",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿A partir de qué monto una operación se considera relevante para reporte?",
+   "rel": [
+    "POL-004§4"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-004§4 (0.63)",
+     "MAN-001§4 (0.60)",
+     "PRO-004§5 (0.59)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-004§4 (0.63)",
+     "MAN-001§4 (0.60)",
+     "PRO-004§5 (0.59)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-001§2 (5.92)",
+     "MAN-001§5 (5.62)",
+     "MAN-001§4 (5.28)"
+    ],
+    "first_correct": null
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-001§4 (0.03)",
+     "MAN-001§5 (0.03)",
+     "POL-004§3 (0.03)"
+    ],
+    "first_correct": 11
+   }
+  },
+  {
+   "id": "Q15",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿Cuántos días de vacaciones me corresponden?",
+   "rel": [
+    "PRO-006§2"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-006§2 (0.82)",
+     "PRO-006§1 (0.56)",
+     "PRO-006§3 (0.53)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-006§2 (0.82)",
+     "PRO-006§1 (0.56)",
+     "PRO-006§3 (0.53)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-006§2 (6.65)",
+     "PRO-006§1 (6.33)",
+     "PRO-006§3 (5.46)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-006§2 (0.03)",
+     "PRO-006§1 (0.03)",
+     "PRO-006§3 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q16",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿Con cuánta anticipación debo pedir mis vacaciones?",
+   "rel": [
+    "PRO-006§3"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-006§2 (0.58)",
+     "PRO-006§1 (0.55)",
+     "POL-003§5 (0.54)"
+    ],
+    "first_correct": 4
+   },
+   "dense": {
+    "top3": [
+     "PRO-006§2 (0.58)",
+     "PRO-006§1 (0.55)",
+     "POL-003§5 (0.54)"
+    ],
+    "first_correct": 4
+   },
+   "keyword": {
+    "top3": [
+     "PRO-006§3 (7.08)",
+     "PRO-006§1 (4.87)",
+     "PRO-006§2 (4.43)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-006§2 (0.03)",
+     "PRO-006§1 (0.03)",
+     "PRO-006§3 (0.03)"
+    ],
+    "first_correct": 3
+   }
+  },
+  {
+   "id": "Q17",
+   "split": "test",
+   "cat": "ambigua",
+   "q": "¿Puedo trabajar desde casa?",
+   "rel": [
+    "POL-005§2",
+    "POL-005§3"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-005§2 (0.50)",
+     "POL-005§5 (0.44)",
+     "POL-005§3 (0.37)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-005§2 (0.50)",
+     "POL-005§5 (0.44)",
+     "POL-005§3 (0.37)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "POL-005§4 (4.04)",
+     "POL-005§2 (3.89)"
+    ],
+    "first_correct": 2
+   },
+   "hybrid": {
+    "top3": [
+     "POL-005§2 (0.03)",
+     "POL-005§4 (0.03)",
+     "POL-005§5 (0.02)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q18",
+   "split": "test",
+   "cat": "ambigua",
+   "q": "Perdí una memoria USB con información de la empresa, ¿qué hago?",
+   "rel": [
+    "POL-001§5",
+    "POL-001§6",
+    "PRO-004§2"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-001§5 (0.56)",
+     "POL-006§9 (0.40)",
+     "PRO-005§1 (0.39)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-001§5 (0.56)",
+     "POL-006§9 (0.40)",
+     "PRO-005§1 (0.39)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "POL-001§5 (7.56)",
+     "POL-006§5 (6.38)",
+     "POL-001§1 (3.71)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "POL-001§5 (0.03)",
+     "POL-006§5 (0.03)",
+     "PRO-005§1 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q19",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿Cuánto tarda en llegar mi equipo de cómputo una vez aprobado?",
+   "rel": [
+    "PRO-002§4"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-002§4 (0.61)",
+     "PRO-006§3 (0.53)",
+     "PRO-001§4 (0.52)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-002§4 (0.61)",
+     "PRO-006§3 (0.53)",
+     "PRO-001§4 (0.52)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-002§1 (4.85)",
+     "POL-006§7 (4.66)",
+     "PRO-002§6 (4.34)"
+    ],
+    "first_correct": 4
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-002§4 (0.03)",
+     "PRO-002§3 (0.03)",
+     "POL-006§9 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q20",
+   "split": "test",
+   "cat": "sinónimo",
+   "q": "¿Con qué frecuencia se hacen copias de seguridad?",
+   "rel": [
+    "PRO-005§2"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-006§7 (0.55)",
+     "PRO-005§5 (0.55)",
+     "PRO-005§4 (0.51)"
+    ],
+    "first_correct": 5
+   },
+   "dense": {
+    "top3": [
+     "POL-006§7 (0.55)",
+     "PRO-005§5 (0.55)",
+     "PRO-005§4 (0.51)"
+    ],
+    "first_correct": 5
+   },
+   "keyword": {
+    "top3": [
+     "PRO-005§2 (4.36)",
+     "POL-002§4 (4.06)",
+     "PRO-004§1 (2.53)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-005§2 (0.03)",
+     "POL-001§6 (0.03)",
+     "POL-006§7 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q21",
+   "split": "test",
+   "cat": "sinónimo",
+   "q": "¿Cómo recupero un archivo que borré por error?",
+   "rel": [
+    "PRO-005§4"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-005§4 (0.55)",
+     "PRO-005§1 (0.45)",
+     "PRO-001§2 (0.38)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-005§4 (0.55)",
+     "PRO-005§1 (0.45)",
+     "PRO-001§2 (0.38)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-005§4 (4.52)",
+     "POL-002§5 (3.16)",
+     "POL-002§3 (3.11)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-005§4 (0.03)",
+     "MAN-001§5 (0.03)",
+     "POL-002§5 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q22",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿Cuál es el horario de atención a clientes?",
+   "rel": [
+    "MAN-002§2"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-001§4 (0.68)",
+     "MAN-002§2 (0.64)",
+     "MAN-002§3 (0.63)"
+    ],
+    "first_correct": 2
+   },
+   "dense": {
+    "top3": [
+     "PRO-001§4 (0.68)",
+     "MAN-002§2 (0.64)",
+     "MAN-002§3 (0.63)"
+    ],
+    "first_correct": 2
+   },
+   "keyword": {
+    "top3": [
+     "PRO-001§4 (7.50)",
+     "MAN-002§1 (5.77)",
+     "POL-005§5 (5.68)"
+    ],
+    "first_correct": 4
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-001§4 (0.03)",
+     "MAN-002§2 (0.03)",
+     "MAN-002§3 (0.03)"
+    ],
+    "first_correct": 2
+   }
+  },
+  {
+   "id": "Q23",
+   "split": "test",
+   "cat": "sinónimo",
+   "q": "¿En cuánto tiempo se contesta una queja de un cliente?",
+   "rel": [
+    "MAN-002§4"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-002§4 (0.79)",
+     "PRO-004§5 (0.70)",
+     "MAN-002§3 (0.69)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-002§4 (0.79)",
+     "PRO-004§5 (0.70)",
+     "MAN-002§3 (0.69)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-002§4 (5.60)",
+     "MAN-002§3 (5.50)",
+     "MAN-002§5 (2.76)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-002§4 (0.03)",
+     "MAN-002§3 (0.03)",
+     "MAN-001§6 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q24",
+   "split": "test",
+   "cat": "complejidad",
+   "q": "¿Cómo se cuadran los saldos del banco contra la contabilidad?",
+   "rel": [
+    "PRO-003§3",
+    "PRO-003§1"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-003§1 (0.79)",
+     "PRO-003§2 (0.71)",
+     "PRO-003§4 (0.57)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-003§1 (0.79)",
+     "PRO-003§2 (0.71)",
+     "PRO-003§4 (0.57)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-003§1 (10.75)",
+     "PRO-003§4 (4.53)",
+     "MAN-001§4 (3.01)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-003§1 (0.03)",
+     "PRO-003§4 (0.03)",
+     "MAN-001§4 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q25",
+   "split": "test",
+   "cat": "complejidad",
+   "q": "¿Qué se hace con las diferencias que siguen sin explicación después de varios días?",
+   "rel": [
+    "PRO-003§5"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-003§5 (0.68)",
+     "PRO-005§3 (0.44)",
+     "PRO-004§6 (0.43)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-003§5 (0.68)",
+     "PRO-005§3 (0.44)",
+     "PRO-004§6 (0.43)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-003§5 (13.16)",
+     "PRO-006§5 (3.94)",
+     "POL-003§4 (3.44)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-003§5 (0.03)",
+     "POL-003§4 (0.03)",
+     "PRO-006§2 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q26",
+   "split": "test",
+   "cat": "sinónimo",
+   "q": "¿Cuánto me reembolsan por el hotel en un viaje de trabajo?",
+   "rel": [
+    "POL-003§2"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-003§2 (0.57)",
+     "POL-003§1 (0.52)",
+     "POL-003§5 (0.48)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-003§2 (0.57)",
+     "POL-003§1 (0.52)",
+     "POL-003§5 (0.48)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "POL-003§1 (7.38)",
+     "POL-003§5 (4.58)",
+     "POL-003§4 (4.28)"
+    ],
+    "first_correct": null
+   },
+   "hybrid": {
+    "top3": [
+     "POL-003§1 (0.03)",
+     "POL-003§5 (0.03)",
+     "POL-003§4 (0.03)"
+    ],
+    "first_correct": 10
+   }
+  },
+  {
+   "id": "Q27",
+   "split": "test",
+   "cat": "directa",
+   "q": "¿Qué cursos debe tomar el personal de nuevo ingreso?",
+   "rel": [
+    "MAN-003§3"
+   ],
+   "semantic": {
+    "top3": [
+     "MAN-003§3 (0.56)",
+     "MAN-003§1 (0.46)",
+     "POL-005§2 (0.45)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "MAN-003§3 (0.56)",
+     "MAN-003§1 (0.46)",
+     "POL-005§2 (0.45)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "MAN-003§1 (11.45)",
+     "MAN-003§3 (10.70)",
+     "MAN-003§4 (5.38)"
+    ],
+    "first_correct": 2
+   },
+   "hybrid": {
+    "top3": [
+     "MAN-003§3 (0.03)",
+     "MAN-003§1 (0.03)",
+     "MAN-003§4 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q28",
+   "split": "test",
+   "cat": "complejidad",
+   "q": "¿Cuánto tiempo se guardan las versiones anteriores de un documento?",
+   "rel": [
+    "POL-002§3"
+   ],
+   "semantic": {
+    "top3": [
+     "POL-002§3 (0.73)",
+     "POL-002§5 (0.61)",
+     "PRO-005§3 (0.57)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "POL-002§3 (0.73)",
+     "POL-002§5 (0.61)",
+     "PRO-005§3 (0.57)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "POL-002§3 (6.94)",
+     "POL-002§2 (5.53)",
+     "POL-002§6 (5.34)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "POL-002§3 (0.03)",
+     "POL-002§6 (0.03)",
+     "POL-002§5 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q29",
+   "split": "test",
+   "cat": "complejidad",
+   "q": "¿En cuánto tiempo hay que avisar a los clientes si se filtraron sus datos?",
+   "rel": [
+    "PRO-004§5"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-004§5 (0.71)",
+     "MAN-002§4 (0.67)",
+     "POL-004§5 (0.64)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-004§5 (0.71)",
+     "MAN-002§4 (0.67)",
+     "POL-004§5 (0.64)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-004§5 (5.64)",
+     "MAN-002§3 (5.13)",
+     "POL-001§4 (4.46)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-004§5 (0.03)",
+     "MAN-002§3 (0.03)",
+     "POL-006§8 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  },
+  {
+   "id": "Q30",
+   "split": "test",
+   "cat": "complejidad",
+   "q": "¿Qué se hace con un equipo infectado con virus?",
+   "rel": [
+    "PRO-004§4"
+   ],
+   "semantic": {
+    "top3": [
+     "PRO-004§4 (0.59)",
+     "POL-006§8 (0.45)",
+     "PRO-004§2 (0.40)"
+    ],
+    "first_correct": 1
+   },
+   "dense": {
+    "top3": [
+     "PRO-004§4 (0.59)",
+     "POL-006§8 (0.45)",
+     "PRO-004§2 (0.40)"
+    ],
+    "first_correct": 1
+   },
+   "keyword": {
+    "top3": [
+     "PRO-004§4 (6.15)",
+     "PRO-002§6 (2.77)",
+     "PRO-002§4 (2.72)"
+    ],
+    "first_correct": 1
+   },
+   "hybrid": {
+    "top3": [
+     "PRO-004§4 (0.03)",
+     "PRO-002§6 (0.03)",
+     "PRO-002§4 (0.03)"
+    ],
+    "first_correct": 1
+   }
+  }
+ ]
+}

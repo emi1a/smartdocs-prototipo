@@ -1,0 +1,18 @@
+archivo,doc_id,titulo,tipo,departamento,version,fecha,estado,tema,repositorio
+MAN-001_Manual_Operaciones_Financieras_v3.2.docx,MAN-001,Manual de Operaciones Financieras,Manual,Operaciones Administrativas,3.2,2026-03-15,vigente,Operaciones financieras,SharePoint
+MAN-001_Manual_Operaciones_Financieras_v3.1.docx,MAN-001,Manual de Operaciones Financieras,Manual,Operaciones Administrativas,3.1,2025-09-01,no vigente,Operaciones financieras,SharePoint
+POL-001_Politica_Seguridad_Informacion_v2.0.docx,POL-001,Política de Seguridad de la Información,Política,Tecnologías de la Información,2.0,2026-01-20,vigente,Autenticación y accesos,Unidad de red compartida
+PRO-001_Procedimiento_Recuperacion_Credenciales_v1.4.pdf,PRO-001,Procedimiento de Recuperación de Credenciales de Colaboradores,Procedimiento,Tecnologías de la Información,1.4,2026-02-10,vigente,Autenticación y accesos,SharePoint
+PRO-002_Procedimiento_Solicitud_Equipo_Computo_v2.1.pdf,PRO-002,Procedimiento de Solicitud de Equipo de Cómputo,Procedimiento,Tecnologías de la Información,2.1,2026-04-05,vigente,Recursos tecnológicos,SharePoint
+PRO-003_Procedimiento_Conciliacion_Bancaria_v1.2.pdf,PRO-003,Procedimiento de Conciliación Bancaria,Procedimiento,Operaciones Administrativas,1.2,2025-11-12,vigente,Operaciones financieras,Unidad de red compartida
+POL-002_Politica_Gestion_Documental_v1.5.docx,POL-002,Política de Gestión Documental y Control de Versiones,Política,Gestión Documental,1.5,2025-10-30,vigente,Gestión documental,Unidad de red compartida
+POL-003_Politica_Gastos_Viaticos_v1.1.docx,POL-003,Política de Gastos y Viáticos,Política,Recursos Humanos,1.1,2026-02-01,vigente,Gastos y viáticos,SharePoint
+MAN-002_Manual_Atencion_Clientes_Portal_v2.4.docx,MAN-002,Manual de Atención a Clientes del Portal,Manual,Operaciones Administrativas,2.4,2026-05-18,vigente,Atención a clientes,SharePoint
+POL-004_Politica_PLD_Conocimiento_Cliente_v3.0.docx,POL-004,Política de Prevención de Lavado de Dinero y Conocimiento del Cliente,Política,Cumplimiento,3.0,2026-03-02,vigente,Cumplimiento normativo,Unidad de red compartida
+PRO-004_Procedimiento_Gestion_Incidentes_Seguridad_v1.3.pdf,PRO-004,Procedimiento de Gestión de Incidentes de Seguridad,Procedimiento,Tecnologías de la Información,1.3,2026-01-27,vigente,Seguridad de la información,SharePoint
+MAN-003_Manual_Incorporacion_Personal_Nuevo_v1.0.docx,MAN-003,Manual de Incorporación de Personal Nuevo,Manual,Recursos Humanos,1.0,2026-06-01,vigente,Capacitación e incorporación,SharePoint
+PRO-005_Procedimiento_Respaldo_Recuperacion_v1.1.pdf,PRO-005,Procedimiento de Respaldo y Recuperación de Información,Procedimiento,Tecnologías de la Información,1.1,2025-12-09,vigente,Seguridad de la información,Unidad de red compartida
+POL-005_Politica_Trabajo_Remoto_v1.2.docx,POL-005,Política de Trabajo Remoto,Política,Recursos Humanos,1.2,2026-04-22,vigente,Condiciones laborales,SharePoint
+PRO-006_Procedimiento_Vacaciones_Permisos_v2.0.pdf,PRO-006,Procedimiento de Solicitud de Vacaciones y Permisos,Procedimiento,Recursos Humanos,2.0,2026-01-12,vigente,Condiciones laborales,SharePoint
+POL-006_Politica_Uso_Aceptable_Equipos_v1.0.docx,POL-006,Política de Uso Aceptable de Equipos de Cómputo,Política,Tecnologías de la Información,1.0,2026-06-15,vigente,Recursos tecnológicos,Unidad de red compartida
+MAN-004_Manual_Gestion_Quejas_Clientes_v1.0.docx,MAN-004,Manual de Gestión de Quejas y Aclaraciones de Clientes,Manual,Operaciones Administrativas,1.0,2026-08-10,vigente,Atención a clientes,Unidad de red compartida
